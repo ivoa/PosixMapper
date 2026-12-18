@@ -57,10 +57,10 @@ post:
       $ref: ../vosi/vosi-std-responses.yaml#/not-authenticated
     '403':
       $ref: ../vosi/vosi-std-responses.yaml#/permission-denied
-    '404':
-      $ref: ../vosi/vosi-std-responses.yaml#/not-found
     '405':
       $ref: ../vosi/vosi-std-responses.yaml#/not-implemented
+    '409':
+      $ref: ../vosi/vosi-std-responses.yaml#/conflict
 
 components:
   schemas:
